@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores de El Salvador — Gastronomía Auténtica</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🌽</span>
+        <span class="logo-text">Sabores<em>SV</em></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#servicios" class="nav-link">Platillos</a>
+        <a href="#galeria" class="nav-link">Galería</a>
+        <a href="#contacto" class="nav-link">Reservar</a>
+        <a href="#contacto" class="nav-cta-btn">Mesa Ya</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <button title="Modo oscuro" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/>
+          <line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/>
+          <line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="tipicos_fondo.webp" alt="Pupusas salvadoreñas recién hechas" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-badge">🇸🇻 Cocina Tradicional Salvadoreña</span>
+      <h1 class="hero-title">
+        El sabor de<br />
+        <em>El Salvador</em><br />
+        en Cada Bocado
+      </h1>
+      <p class="hero-subtitle">
+        Desde las pupusas de abuela hasta los tamales de elote,
+        te traemos la auténtica sazón que une familias desde hace siglos.
+      </p>
+      <div class="hero-actions">
+        <a href="#servicios" class="btn btn-primary">Ver Platillos</a>
+        <a href="#contacto" class="btn btn-outline">Reservar Mesa</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">+25</span>
+          <span class="stat-lbl">Platillos Típicos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-lbl">Años de Tradición</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-lbl">Clientes Felices</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#nosotros" class="scroll-down" aria-label="Bajar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-img-wrap">
+          <img src="pupusera.webp" class="nosotros-img">
+          <!-- <img
+           src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=85&fit=crop"
+            alt="Cocinera preparando pupusas"
+            class="nosotros-img"
+          /> -->
+          <div class="nosotros-badge-float">
+            <span class="badge-year">Est. 2012</span>
+            <span class="badge-sub">San Salvador</span>
+          </div>
+        </div>
+
+        <div class="nosotros-text">
+          <span class="section-label">Nuestra Historia</span>
+          <h2 class="section-title">Tradición que<br /><em>sabe a hogar</em></h2>
+          <p>
+            <strong>Sabores SV</strong> nació en 2012 de las manos de Doña Carmen,
+            una abuela tlalpequeña que guardaba las recetas más preciadas
+            de su familia. Lo que empezó como un pequeño comedor en el mercado
+            central se convirtió en el restaurante de referencia de la gastronomía
+            típica salvadoreña en la capital.
+          </p>
+          <p>
+            Usamos ingredientes frescos del mercado local: maíz nixtamalizado,
+            frijoles de seda, loroco fresco y queso artesanal. Cada platillo
+            cuenta una historia de identidad, familia y orgullo nacional.
+          </p>
+
+          <ul class="nosotros-valores">
+            <li>
+              <span class="valor-icon">🌽</span>
+              <div>
+                <strong>Ingredientes locales</strong>
+                <span>Proveedores campesinos de Chalatenango y Cuscatlán.</span>
+              </div>
+            </li>
+            <li>
+              <span class="valor-icon">👩‍🍳</span>
+              <div>
+                <strong>Recetas originales</strong>
+                <span>Sin atajos, sin mezclas industriales, solo sazón de verdad.</span>
+              </div>
+            </li>
+            <li>
+              <span class="valor-icon">🤝</span>
+              <div>
+                <strong>Economía solidaria</strong>
+                <span>Apoyamos a más de 30 familias productoras del interior del país.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS / PLATILLOS ===== -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Lo Más Pedido</span>
+        <h2 class="section-title">Platillos <em>Estrella</em></h2>
+        <p class="section-sub">
+          Un recorrido por los sabores que definen nuestra identidad gastronómica.
+        </p>
+      </div>
+
+      <!-- Filtro interactivo -->
+      <div class="filtros" id="filtros">
+        <button class="filtro-btn active" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" data-filtro="principal">Platos Fuertes</button>
+        <button class="filtro-btn" data-filtro="desayuno">Desayunos</button>
+        <button class="filtro-btn" data-filtro="bebida">Bebidas</button>
+        <button class="filtro-btn" data-filtro="postre">Postres</button>
+      </div>
+
+      <div class="cards-grid" id="cards-grid">
+
+        <article class="card" data-categoria="principal">
+          <div class="card-img-wrap">
+            <img src="revueltas.png" alt="Pupusas de chicharrón y queso" loading="lazy" />
+            <span class="card-tag">Ícono Nacional</span>
+          </div>
+          <div class="card-body">
+            <h3>Pupusas Revueltas</h3>
+            <p>Masa de maíz rellena de chicharrón molido, frijoles refritos y queso blanco. Servidas con curtido y salsa
+              roja casera.</p>
+            <div class="card-footer">
+              <span class="card-precio">$1.50 c/u</span>
+              <button class="btn-agregar" onclick="agregarAlPedido('Pupusas Revueltas', 1.50)">+ Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="desayuno">
+          <div class="card-img-wrap">
+            <img src="desayuno.jpg" alt="Desayuno típico salvadoreño" loading="lazy" />
+            <span class="card-tag">Desayuno</span>
+          </div>
+          <div class="card-body">
+            <h3>Desayuno Típico</h3>
+            <p>Huevos revueltos con chorizo salvadoreño, frijoles de la olla, plátano frito maduro, crema y queso duro
+              rallado con tortillas.</p>
+            <div class="card-footer">
+              <span class="card-precio">$4.50</span>
+              <button class="btn-agregar" onclick="agregarAlPedido('Desayuno Típico', 4.50)">+ Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="principal">
+          <div class="card-img-wrap">
+            <img src="sopa.jpg" alt="Sopa de res salvadoreña" loading="lazy" />
+            <span class="card-tag">Plato Fuerte</span>
+          </div>
+          <div class="card-body">
+            <h3>Sopa de Res</h3>
+            <p>Caldo concentrado con costilla de res, güisquil, yuca, chayote, elote y verduras del campo, con un toque
+              de hierbabuena.</p>
+            <div class="card-footer">
+              <span class="card-precio">$5.00</span>
+              <button class="btn-agregar" onclick="agregarAlPedido('Sopa de Res', 5.00)">+ Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="postre">
+          <div class="card-img-wrap">
+            <img src="arroz_con_leche.jpeg" alt="Arroz con leche salvadoreño" loading="lazy" />
+            <span class="card-tag">Postre</span>
+          </div>
+          <div class="card-body">
+            <h3>Arroz con Leche</h3>
+            <p>Receta de abuela: arroz cremoso con leche entera, canela molida, pasas sultanas y una pizca de vainilla
+              artesanal.</p>
+            <div class="card-footer">
+              <span class="card-precio">$2.00</span>
+              <button class="btn-agregar" onclick="agregarAlPedido('Arroz con Leche', 2.00)">+ Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="bebida">
+          <div class="card-img-wrap">
+            <img src="horchata.jpg" alt="Horchata salvadoreña" loading="lazy" />
+            <span class="card-tag">Bebida</span>
+          </div>
+          <div class="card-body">
+            <h3>Horchata de Morro</h3>
+            <p>Bebida refrescante de semilla de morro tostada, canela, ajonjolí y especias, sin colorantes, preparada al
+              momento.</p>
+            <div class="card-footer">
+              <span class="card-precio">$1.25</span>
+              <button class="btn-agregar" onclick="agregarAlPedido('Horchata de Morro', 1.25)">+ Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="principal">
+          <div class="card-img-wrap">
+            <img src="yuca.jpeg" alt="Yuca frita con chicharrón" loading="lazy" />
+            <span class="card-tag">Antojito</span>
+          </div>
+          <div class="card-body">
+            <h3>Yuca con Chicharrón</h3>
+            <p>Yuca hervida y luego dorada, acompañada de chicharrón de cerdo crocante, pepescas, curtido y salsa de
+              tomate con jalapeño.</p>
+            <div class="card-footer">
+              <span class="card-precio">$4.00</span>
+              <button class="btn-agregar" onclick="agregarAlPedido('Yuca con Chicharrón', 4.00)">+ Pedir</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Carrito flotante -->
+      <div class="carrito-bar" id="carrito-bar">
+        <span class="carrito-info">
+          🛒 <span id="carrito-count">0</span> platillo(s) —
+          <strong>$<span id="carrito-total">0.00</span></strong>
+        </span>
+        <button class="btn-carrito-clear" onclick="limpiarCarrito()">Vaciar</button>
+        <a href="#contacto" class="btn btn-primary btn-sm">Confirmar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA (interacción DOM) ===== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Galería</span>
+        <h2 class="section-title">Nuestra <em>Cocina</em></h2>
+      </div>
+
+      <div class="galeria-grid">
+        <div class="galeria-item" onclick="abrirLightbox(this)">
+          <img src="varios1.jpg" alt="Ambiente del restaurante" loading="lazy" />
+          <div class="galeria-overlay"><span>Nuestro ambiente</span></div>
+        </div>
+        <div class="galeria-item" onclick="abrirLightbox(this)">
+          <img src="varios2.jpg" alt="Platillos preparados" loading="lazy" />
+          <div class="galeria-overlay"><span>Presentación</span></div>
+        </div>
+        <div class="galeria-item" onclick="abrirLightbox(this)">
+          <img src="varios3.jpeg" alt="Ingredientes frescos" loading="lazy" />
+          <div class="galeria-overlay"><span>Ingredientes frescos</span></div>
+        </div>
+        <div class="galeria-item" onclick="abrirLightbox(this)">
+          <img src="varios4.webp" alt="Ensalada fresca" loading="lazy" />
+          <div class="galeria-overlay"><span>Frescura del campo</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="cerrarLightbox()">
+      <button class="lightbox-close" onclick="cerrarLightbox()">✕</button>
+      <img src="" alt="" id="lightbox-img" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </section>
+
+  <!-- ===== FORMULARIO ===== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <span class="section-label">Reservaciones</span>
+          <h2 class="section-title">Reserva tu<br /><em>Mesa Hoy</em></h2>
+          <p>Garantiza tu lugar en nuestra mesa. Respondemos en menos de 2 horas en horario de atención.</p>
+
+          <ul class="contacto-datos">
+            <li>
+              <span class="dato-icon">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <span>Colonia Escalón, Calle La Mascota #47, San Salvador</span>
+              </div>
+            </li>
+            <li>
+              <span class="dato-icon">🕐</span>
+              <div>
+                <strong>Horario</strong>
+                <span>Lunes–Domingo: 7:00 AM – 9:00 PM</span>
+              </div>
+            </li>
+            <li>
+              <span class="dato-icon">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <span>+503 2200-1234</span>
+              </div>
+            </li>
+            <li>
+              <span class="dato-icon">✉️</span>
+              <div>
+                <strong>Correo</strong>
+                <span>hola@saboressv.com.sv</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-wrap">
+          <form id="reservaForm" novalidate>
+            <div class="form-group">
+              <label for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. María García" autocomplete="name" />
+              <span class="error-msg" id="error-nombre"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="maria@correo.com" autocomplete="email" />
+              <span class="error-msg" id="error-email"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono *</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="7000-0000" autocomplete="tel" />
+              <span class="error-msg" id="error-telefono"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fecha">Fecha *</label>
+                <input type="date" id="fecha" name="fecha" />
+                <span class="error-msg" id="error-fecha"></span>
+              </div>
+              <div class="form-group">
+                <label for="personas">Personas *</label>
+                <select id="personas" name="personas">
+                  <option value="">Seleccionar</option>
+                  <option value="1">1 persona</option>
+                  <option value="2">2 personas</option>
+                  <option value="3-4">3–4 personas</option>
+                  <option value="5-8">5–8 personas</option>
+                  <option value="9+">9+ personas</option>
+                </select>
+                <span class="error-msg" id="error-personas"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Petición especial (opcional)</label>
+              <textarea id="mensaje" name="mensaje" rows="3"
+                placeholder="Alergias, celebración especial, preferencia de mesa..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="btn-submit">
+              Confirmar Reservación
+            </button>
+          </form>
+
+          <div class="form-success" id="form-success">
+            <span class="success-icon">🎉</span>
+            <h3>¡Reserva recibida!</h3>
+            <p>Confirmaremos tu mesa por correo y WhatsApp. ¡Nos vemos pronto!</p>
+            <button class="btn btn-outline" onclick="resetForm()">Hacer otra reserva</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-icon">🌽</span>
+            <span class="logo-text">Sabores<em>SV</em></span>
+          </a>
+          <p>Preservando la gastronomía salvadoreña con amor, sazón y tradición desde 2012.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9.14a8.16 8.16 0 0 0 4.77 1.52V7.21a4.85 4.85 0 0 1-1-.52z" />
+              </svg>
+            </a>
+            <a href="#" aria-label="WhatsApp" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navegar</h4>
+          <ul>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Platillos</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Reservaciones</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Platillos</h4>
+          <ul>
+            <li><a href="#servicios">Pupusas</a></li>
+            <li><a href="#servicios">Sopa de Res</a></li>
+            <li><a href="#servicios">Yuca Frita</a></li>
+            <li><a href="#servicios">Horchata</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Términos y condiciones</a></li>
+            <li><a href="#">Menú PDF</a></li>
+            <li><a href="#">Trabaja con nosotros</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year"></span> Sabores SV. Todos los derechos reservados.</p>
+        <p>Diseñado con ❤️ y sazón en El Salvador 🇸🇻</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Regresar al inicio">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
